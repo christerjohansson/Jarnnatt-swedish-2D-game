@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Järnnatt</title>
+<link rel="stylesheet" href="src/style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="label" hidden></div>
+<div id="speech" hidden></div>
+<div id="dialog" hidden></div>
+
+<div id="bar" hidden>
+  <div id="inv"></div>
+  <button id="radioBtn" hidden title="Radio-Gunnar">
+    <svg viewBox="0 0 40 28"><rect x="2" y="6" width="36" height="20" rx="3" fill="#6b5a3e"/><circle cx="12" cy="16" r="6" fill="#2a241c"/><rect x="22" y="11" width="12" height="3" fill="#e6b36a"/><rect x="22" y="17" width="12" height="2" fill="#2a241c"/><line x1="30" y1="6" x2="36" y2="1" stroke="#aaa" stroke-width="1.5"/></svg>
+    <span>Radio</span>
+  </button>
+  <button id="menuBtn">Meny</button>
+</div>
+
+<div id="radio" hidden>
+  <div class="radio-face">
+    <div class="radio-title">FOLKRADION · modell Gunnar</div>
+    <div class="scale"><div class="ticks"></div><div id="needle"></div></div>
+    <div class="readout"><span id="freq">88.0 MHz</span><span id="station">brus</span></div>
+    <input id="dial" type="range" min="87.5" max="108" step="0.1" value="88.0">
+    <div class="radio-btns"><button id="radioListen" disabled>Lyssna</button><button id="radioClose">Stäng</button></div>
+  </div>
+</div>
+
+<div id="menu" hidden>
+  <button data-a="help">Hjälp</button>
+  <button data-a="sound">Ljud: på</button>
+  <button data-a="title">Till titelskärmen</button>
+  <button data-a="close">Tillbaka till spelet</button>
+  <p>Spelet sparas automatiskt.</p>
+</div>
+
+<div id="help" hidden>
+  <div>
+    <h3>Så spelar du</h3>
+    <p><b>Vänsterklick</b> – gå, använd, prata.</p>
+    <p><b>Högerklick</b> – titta på något.</p>
+    <p><b>Föremål</b> – klicka på ett föremål i väskan och sedan på något i världen. Högerklicka på föremålet för att titta på det.</p>
+    <p><b>Radio</b> – vrid på ratten tills du hittar en station och tryck <i>Lyssna</i>.</p>
+    <p><b>Klick, mellanslag eller Enter</b> – hoppa över en replik.</p>
+    <p>På mobil: tryck = använd, håll inne = titta.</p>
+    <p class="dim">Klicka för att stänga.</p>
+  </div>
+</div>
+
+<div id="card" hidden></div>
+<div id="fade"></div>
+
+<div id="title">
+  <div class="title-bg"></div>
+  <div class="title-in">
+    <h1>Järnnatt</h1>
+    <p class="tag">Ett peka-och-klicka-äventyr i den nordiska mörkertiden</p>
+    <div id="titleBtns"></div>
+    <div id="chapters"></div>
+    <p class="foot">Vänsterklick: använd · Högerklick: titta</p>
+  </div>
+</div>
+
+<noscript>Järnnatt behöver JavaScript.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
