@@ -26,6 +26,6 @@ jobs:
               try { new Function(fs.readFileSync(s, "utf8")); console.log("OK  " + s); }
               catch (e) { console.error("FEL " + s + ": " + e.message); fel++; }
             }
-            for (const f of ["src/style.css", "img/titel.jpg", "img/logo.svg"]) if (!fs.existsSync(f)) { console.error("Saknas: " + f); fel++; }
+            for (const f of ["src/style.css", "img/titel.jpg", "img/logo.png"]) if (!fs.existsSync(f)) { console.error("Saknas: " + f); fel++; }
             process.exit(fel ? 1 : 0);
           '

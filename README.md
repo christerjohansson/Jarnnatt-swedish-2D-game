@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/logo.svg" alt="Järnnatt" width="720">
+  <img src="img/logo.png" alt="Järnnatt – ett äventyr i mörkertiden" width="100%">
 </p>
 
 <p align="center">
