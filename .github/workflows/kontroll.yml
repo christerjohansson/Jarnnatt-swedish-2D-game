@@ -1,0 +1,31 @@
+name: kontroll
+
+on:
+  push:
+    branches: [main, development]
+  pull_request:
+
+jobs:
+  kontroll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Kontrollera att alla skript finns och kan tolkas
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("index.html", "utf8");
+            const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
+            if (!srcs.length) { console.error("Inga skript i index.html"); process.exit(1); }
+            let fel = 0;
+            for (const s of srcs) {
+              if (!fs.existsSync(s)) { console.error("Saknas: " + s); fel++; continue; }
+              try { new Function(fs.readFileSync(s, "utf8")); console.log("OK  " + s); }
+              catch (e) { console.error("FEL " + s + ": " + e.message); fel++; }
+            }
+            for (const f of ["src/style.css", "img/titel.jpg", "img/logo.svg"]) if (!fs.existsSync(f)) { console.error("Saknas: " + f); fel++; }
+            process.exit(fel ? 1 : 0);
+          '

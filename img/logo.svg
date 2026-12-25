@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Järnnatt">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060b18"/><stop offset=".6" stop-color="#14223c"/><stop offset="1" stop-color="#3c4d68"/>
+    </linearGradient>
+    <linearGradient id="aur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#50e6a0" stop-opacity="0"/><stop offset=".6" stop-color="#50e6a0" stop-opacity=".55"/><stop offset="1" stop-color="#50e6a0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy="1" r=".6">
+      <stop offset="0" stop-color="#ff9a45" stop-opacity=".75"/><stop offset="1" stop-color="#ff9a45" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3240"/><stop offset="1" stop-color="#1a202b"/></linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2b0"/><stop offset=".55" stop-color="#ffb46a"/><stop offset="1" stop-color="#c4552a"/></linearGradient>
+  </defs>
+  <rect width="960" height="300" rx="18" fill="url(#sky)"/>
+  <!-- norrsken -->
+  <path d="M520 40 C600 10 700 70 780 30 C840 0 900 50 940 30 L940 150 C880 170 820 120 760 160 C700 190 620 130 540 160 Z" fill="url(#aur)"/>
+  <g fill="#dfe8ff" opacity=".8"><circle cx="90" cy="40" r="1.3"/><circle cx="210" cy="70" r="1"/><circle cx="330" cy="30" r="1.4"/><circle cx="460" cy="55" r="1"/><circle cx="880" cy="90" r="1.2"/><circle cx="620" cy="25" r="1"/></g>
+  <!-- fjäll -->
+  <path d="M0 232 L80 200 L150 222 L240 186 L330 220 L430 196 L520 226 L640 190 L760 222 L860 198 L960 220 L960 300 L0 300 Z" fill="#28354c"/>
+  <!-- kupolen -->
+  <ellipse cx="160" cy="240" rx="190" ry="150" fill="url(#glow)"/>
+  <path d="M40 238 A120 104 0 0 1 280 238 Z" fill="url(#dome)" stroke="#12151d" stroke-width="5"/>
+  <g fill="none" stroke="#0c0f15" stroke-width="3">
+    <path d="M160 134 V238"/><path d="M160 134 C110 150 86 200 82 238"/><path d="M160 134 C210 150 234 200 238 238"/>
+    <path d="M58 200 Q160 214 262 200"/><path d="M86 164 Q160 176 234 164"/>
+  </g>
+  <g fill="#ffc27a"><rect x="96" y="214" width="5" height="4"/><rect x="118" y="222" width="5" height="4"/><rect x="150" y="208" width="5" height="4"/><rect x="190" y="220" width="5" height="4"/><rect x="214" y="206" width="5" height="4"/><rect x="132" y="186" width="4" height="3"/><rect x="176" y="190" width="4" height="3"/><rect x="236" y="226" width="5" height="4"/><rect x="72" y="228" width="5" height="4"/></g>
+  <rect x="152" y="122" width="16" height="12" fill="#2a2f38" stroke="#12151d" stroke-width="3"/><circle cx="160" cy="117" r="7" fill="#ff3a2a"/>
+  <!-- spår mot kupolen -->
+  <path d="M120 300 L158 240 M200 300 L162 240" stroke="#0c0f15" stroke-width="5"/>
+  <!-- titel -->
+  <text x="320" y="176" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="10" fill="url(#txt)" stroke="#12151d" stroke-width="5" paint-order="stroke">JÄRNNATT</text>
+  <text x="326" y="226" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="7" fill="#d9e3f0">ETT TECKNAT ÄVENTYR I MÖRKERTIDEN</text>
+</svg>
